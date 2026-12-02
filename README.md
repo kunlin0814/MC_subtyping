@@ -47,7 +47,5 @@ Outputs are written under `data/processed/` and `results/` (figures in `results/
 - `results/` – intermediate results, figures, and trained models.
 
 ## Publication
-Watson J, Wang T, Ho KL, et al. Human basal-like breast cancer is represented by one of the two mammary tumor subtypes in dogs. *Breast Cancer Research*. 2023;25:114. https://doi.org/10.1186/s13058-023-01705-5
+Human basal-like breast cancer is represented by one of the two mammary tumor subtypes in dogs. *Breast Cancer Research*. 2023;25:114. https://doi.org/10.1186/s13058-023-01705-5
 
-## Acknowledgements
-We extend our heartfelt gratitude to Tanakamol Mahawan from The University of Liverpool for his invaluable contributions in designing the prototype.
